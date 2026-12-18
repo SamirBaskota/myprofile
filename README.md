@@ -5,7 +5,7 @@
 * aaveydhan
 ``` 
 yo yo honey singh yeah yeah yeah yeah
-hi ja;gsjkdh;akjh;hk;kags;kdkjld 
+yo yo it's for fun guys what's up
 ```
 
 [linkden](https://np.linkedin.com/)
